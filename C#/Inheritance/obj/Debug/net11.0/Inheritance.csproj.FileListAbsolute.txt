@@ -1,0 +1,16 @@
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\bin\Debug\net11.0\Inheritance.exe
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\bin\Debug\net11.0\Inheritance.deps.json
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\bin\Debug\net11.0\Inheritance.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\bin\Debug\net11.0\Inheritance.runtimeconfig.dev.json
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\bin\Debug\net11.0\Inheritance.dll
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\bin\Debug\net11.0\Inheritance.pdb
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.dll
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\refint\Inheritance.dll
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.pdb
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inheritance.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\ref\Inheritance.dll
+C:\Users\Admin\OneDrive\Desktop\practice\dotnet\PracticeConsoleApp\SimpleConsole\Inheritance\obj\Debug\net11.0\Inherita.2CDECF0F.Up2Date
