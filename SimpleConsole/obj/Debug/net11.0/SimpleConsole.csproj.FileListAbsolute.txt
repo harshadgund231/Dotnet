@@ -1,0 +1,16 @@
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\bin\Debug\net11.0\SimpleConsole.exe
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\bin\Debug\net11.0\SimpleConsole.deps.json
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\bin\Debug\net11.0\SimpleConsole.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\bin\Debug\net11.0\SimpleConsole.runtimeconfig.dev.json
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\bin\Debug\net11.0\SimpleConsole.dll
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\bin\Debug\net11.0\SimpleConsole.pdb
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.dll
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\refint\SimpleConsole.dll
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.pdb
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleConsole.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\ref\SimpleConsole.dll
+C:\Users\Admin\OneDrive\Desktop\TAP\dotnet\PracticeConsoleApp\SimpleConsole\obj\Debug\net11.0\SimpleCo.49375C82.Up2Date
