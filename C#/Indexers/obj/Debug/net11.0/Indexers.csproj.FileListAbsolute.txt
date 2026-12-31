@@ -1,0 +1,16 @@
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\bin\Debug\net11.0\Indexers.exe
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\bin\Debug\net11.0\Indexers.deps.json
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\bin\Debug\net11.0\Indexers.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\bin\Debug\net11.0\Indexers.runtimeconfig.dev.json
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\bin\Debug\net11.0\Indexers.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\bin\Debug\net11.0\Indexers.pdb
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\refint\Indexers.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.pdb
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\ref\Indexers.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\Indexers\obj\Debug\net11.0\Indexers.csproj.Up2Date

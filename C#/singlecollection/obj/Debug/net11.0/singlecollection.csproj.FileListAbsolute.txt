@@ -1,0 +1,16 @@
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\bin\Debug\net11.0\singlecollection.exe
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\bin\Debug\net11.0\singlecollection.deps.json
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\bin\Debug\net11.0\singlecollection.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\bin\Debug\net11.0\singlecollection.runtimeconfig.dev.json
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\bin\Debug\net11.0\singlecollection.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\bin\Debug\net11.0\singlecollection.pdb
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\refint\singlecollection.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.pdb
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singlecollection.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\ref\singlecollection.dll
+C:\Users\Admin\OneDrive\Desktop\practice\Collection\singlecollection\obj\Debug\net11.0\singleco.A5C23341.Up2Date
